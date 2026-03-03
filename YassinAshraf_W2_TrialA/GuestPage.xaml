@@ -1,0 +1,68 @@
+﻿<Page x:Class="YassinAshraf_W2_TrialA.GuestPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:YassinAshraf_W2_TrialA"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="GuestPage">
+
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Back ground.jpg"></ImageBrush>
+        </Grid.Background>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+        <StackPanel Orientation="Horizontal" Grid.ColumnSpan="2" HorizontalAlignment="Center">
+            <Border Padding="30" CornerRadius="30">
+                <Border.Background>
+                    <ImageBrush ImageSource="/Guest icon.png"></ImageBrush>
+                </Border.Background>
+            </Border>
+            <Label FontSize="30" Foreground="White">Welcome,Guest!</Label>
+        </StackPanel>
+        <Border Grid.Row="1" Background="White" CornerRadius="50" Margin="15">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                </Grid.RowDefinitions>
+                <Label HorizontalAlignment="Center" FontSize="25">Explore the App</Label>
+                <Label Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">Borrow Products</Label>
+                <Label Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">View Offers and Deals</Label>
+                <Label Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">Track Your Orders</Label>
+                <Label Grid.Row="4" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">Latest Arrivals</Label>
+                <Label Grid.Row="5" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">Best Sellers</Label>
+            </Grid>
+        </Border>
+        <Border Grid.Row="1" Grid.Column="1" Background="White" CornerRadius="50" Margin="15">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                    <RowDefinition></RowDefinition>
+                </Grid.RowDefinitions>
+                <Label HorizontalAlignment="Center" FontSize="25">Featured Products</Label>
+                <Label Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">Best Sellers</Label>
+                <Label Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16">Big Discounts</Label>
+            </Grid>
+        </Border>
+        <Button Grid.Row="2" Grid.ColumnSpan="2" FontSize="18" Background="White" HorizontalAlignment="Center" Padding="50,10,50,10" Click="CAClick">Create Account</Button>
+        <TextBlock Grid.Row="3" Grid.ColumnSpan="2" HorizontalAlignment="Center"><Hyperlink FontSize="16" Click="ICClick">I'm a Customer</Hyperlink></TextBlock>
+        <Label Grid.Row="4" Grid.ColumnSpan="2" HorizontalAlignment="Center" FontSize="20">Shop Now and Save!</Label>
+    </Grid>
+</Page>

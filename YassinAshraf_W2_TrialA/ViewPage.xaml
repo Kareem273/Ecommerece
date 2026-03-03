@@ -1,0 +1,60 @@
+﻿<Page x:Class="YassinAshraf_W2_TrialA.ViewPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:YassinAshraf_W2_TrialA"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ViewPage">
+
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Label HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="30" FontWeight="Bold">
+            View Page
+        </Label>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Label FontSize="18">Product Name: </Label>
+            <TextBox FontSize="25" Name="PName" Width="500"></TextBox>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Label FontSize="18">Price:</Label>
+            <TextBox FontSize="25" Width="500" Name="Price"></TextBox>
+        </StackPanel>
+        <StackPanel Grid.Row="3" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Label FontSize="18">Descriptiom:</Label>
+            <TextBox FontSize="25" Name="Description" Width="500"></TextBox>
+        </StackPanel>
+        <StackPanel Grid.Row="4" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Label FontSize="18">Product ID:</Label>
+            <TextBox FontSize="25" Name="PID" Width="500"></TextBox>
+        </StackPanel>
+        <StackPanel Grid.Row="5" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Label FontSize="18">Quantity: </Label>
+            <TextBox FontSize="25" Name="Quan" Width="500"></TextBox>
+        </StackPanel>
+        <StackPanel Grid.Row="6" Orientation="Horizontal" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Label FontSize="18">Category:</Label>
+            <TextBox FontSize="25" Name="Category" Width="500"></TextBox>
+        </StackPanel>
+        <Grid Grid.Row="7">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Button HorizontalAlignment="Center" VerticalAlignment="Center" Padding="100,10,100,10" Click="UpdateClick" FontSize="18">Update</Button>
+            <Button HorizontalAlignment="Center" VerticalAlignment="Center" Padding="100,10,100,10" FontSize="18" Grid.Column="1">Reload</Button>
+        </Grid>
+        <Button HorizontalAlignment="Center" VerticalAlignment="Center" Padding="100,10,100,10" Click="PlistClick" FontSize="18" Grid.Row="8">Product List Page</Button>
+    </Grid>
+</Page>
